@@ -1,5 +1,3 @@
-    # CodeRabbit full site review trigger
-
 from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
@@ -203,10 +201,11 @@ async def root():
         },
         "features": [
             "Virtual trading with 🪙100,000 starting balance",
-            "Real-time stock data",
+            "Real-time stock data with market hours tracking",
             "Portfolio tracking and analytics",
+            "50 achievements and daily challenges",
             "Global leaderboard",
-            "Educational resources"
+            "Educational learning modules"
         ]
     }
 
