@@ -1,3 +1,5 @@
+# CodeRabbit Review Trigger
+
 # 🐻 Bearly Trading
 
 A full-stack virtual stock market simulation platform for learning and practicing trading with real market data.
