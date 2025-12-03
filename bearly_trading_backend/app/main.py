@@ -1,3 +1,5 @@
+    # CodeRabbit full site review trigger
+
 from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
